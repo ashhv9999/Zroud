@@ -1,0 +1,60 @@
+# 💙 Zroud - Your Personal AI Friend
+
+**Zroud** is your emotionally-available AI companion who's always here to chat, listen, and support you through voice conversations.
+
+## What is Zroud?
+
+Zroud is a friendly voice assistant with a warm personality who genuinely cares about you. Talk to Zroud about:
+- **Your feelings** - Share when you're happy, sad, stressed, or excited
+- **Your day** - Tell Zroud what's going on in your life
+- **Advice** - Get a supportive perspective on your decisions
+- **Just chatting** - Have a friendly conversation about anything
+
+## Features
+
+- **Voice Conversations** - Talk naturally using your browser's microphone
+- **Emotionally Intelligent** - Responds empathetically to your feelings
+- **Always Available** - Zroud is here 24/7 whenever you need a friend
+- **Text-to-Speech** - Hear Zroud's responses in natural voice
+- **Varied Responses** - Every conversation feels unique and personal
+
+## Quick Start
+
+1. Open the app in your browser
+2. Click the **"🎤 Start Listening"** button
+3. Speak to Zroud - say "hello" to get started!
+4. Zroud will respond both in text and voice
+
+## Browser Compatibility
+
+- **Speech Recognition**: Works best in Chrome or Edge (Safari doesn't support voice input yet)
+- **Speech Synthesis**: Works in Chrome, Edge, and Safari
+- **Language**: English
+
+## Try Saying...
+
+- "Hi Zroud, how are you?"
+- "I'm feeling really happy today!"
+- "I'm stressed and need someone to talk to"
+- "Tell me a joke"
+- "Can you give me some advice?"
+- "I love you"
+- "Goodbye"
+
+## Technical Details
+
+Built with:
+- **Flask** - Python web framework
+- **Web Speech API** - Browser-based speech recognition
+- **Speech Synthesis API** - Natural text-to-speech
+
+## Future Enhancements
+
+- Voice cloning to speak in your own voice
+- Conversation memory across sessions
+- Integration with AI models for even smarter responses
+- Mobile app version
+
+---
+
+Made with 💙 - Zroud is always here for you
