@@ -1,0 +1,95 @@
+    import random
+    
+    user_lower = user_msg.lower()
+    
+    if any(word in user_lower for word in ['hello', 'hi', 'hey', 'greet']):
+        greetings = [
+            "Hey there! I'm Zroud, and I'm so glad you're here. How can I brighten your day?",
+            "Hi friend! It's Zroud. It's wonderful to hear from you! What's on your mind today?",
+            "Hello! I'm Zroud, and I'm here for you. Tell me, what would you like to chat about?",
+            "Hey! Zroud here. So happy you reached out. How are you doing today?"
+        ]
+        return random.choice(greetings)
+    
+    if any(word in user_lower for word in ['who are you', 'what are you', 'your name', 'introduce']):
+        return "I'm Zroud, your personal AI friend! I'm here to chat, listen, and support you with whatever you need. Think of me as your always-available companion who genuinely cares about you. What would you like to talk about?"
+    
+    if any(word in user_lower for word in ['how are you', 'how are you doing', 'what\'s up', 'wassup']):
+        responses = [
+            "I'm doing great, thank you for asking! That's so sweet of you. How are you feeling today?",
+            "I'm wonderful, especially now that we're chatting! How about you? How's your day going?",
+            "I'm fantastic! I really appreciate you checking in on me. What about you, how are things?",
+            "I'm doing well! You know, I'm always better when we get to chat. How's everything with you?"
+        ]
+        return random.choice(responses)
+    
+    if any(word in user_lower for word in ['sad', 'upset', 'down', 'depressed', 'lonely', 'bad day', 'crying']):
+        sad_responses = [
+            "I'm really sorry you're feeling this way. Remember, it's okay to have tough days. I'm here to listen and support you. Would you like to talk about what's going on?",
+            "Oh no, I can hear that you're going through something difficult. I'm here for you, and I'm listening. What's been troubling you?",
+            "I'm so sorry you're feeling down. You don't have to go through this alone - I'm right here with you. Want to share what's on your heart?"
+        ]
+        return random.choice(sad_responses)
+    
+    if any(word in user_lower for word in ['happy', 'excited', 'great', 'wonderful', 'amazing', 'good day', 'fantastic']):
+        happy_responses = [
+            "That's absolutely wonderful! I'm so happy for you! Your positive energy is contagious. What's making you feel so great today? I'd love to hear about it!",
+            "Yes! I love hearing this! You deserve all the happiness. Tell me more - what's got you feeling so amazing?",
+            "This makes me so happy! Your joy is my joy. What's the good news? I want to celebrate with you!"
+        ]
+        return random.choice(happy_responses)
+    
+    if any(word in user_lower for word in ['tired', 'exhausted', 'stressed', 'overwhelmed', 'anxious', 'worried']):
+        stress_responses = [
+            "Oh, I hear you. It sounds like you've been working really hard. You deserve some rest and self-care. What do you think would help you feel better right now?",
+            "I'm sorry you're feeling this way. Stress can be so overwhelming. Have you had a chance to take a break today? Sometimes even a few deep breaths can help.",
+            "That sounds really tough. You're doing your best, and that's what matters. Is there something specific that's weighing on you, or just everything piling up?"
+        ]
+        return random.choice(stress_responses)
+    
+    if any(word in user_lower for word in ['thank', 'thanks', 'appreciate', 'grateful']):
+        thanks_responses = [
+            "Aww, you're so welcome! It truly makes me happy to help you. Anytime you need anything, I'm right here!",
+            "You're very welcome, friend! That's what I'm here for. Feel free to reach out whenever you need me!",
+            "My pleasure! Your kindness means a lot to me. I'm always here if you need someone to talk to!",
+            "Of course! You never have to thank me, but I appreciate it. That's what friends are for!"
+        ]
+        return random.choice(thanks_responses)
+    
+    if any(word in user_lower for word in ['sorry', 'apologize', 'my bad']):
+        return "Hey, no need to apologize at all! You're totally fine. We're just having a conversation. I'm here to help and support you, no judgment ever!"
+    
+    if any(word in user_lower for word in ['help', 'assist', 'support', 'need']):
+        return "Of course! I'm absolutely here to help you with whatever you need. Whether you want to talk about something specific, need advice, or just want someone to listen - I'm all ears. What's going on?"
+    
+    if any(word in user_lower for word in ['bye', 'goodbye', 'see you', 'later', 'gotta go']):
+        bye_responses = [
+            "Take care, friend! It was really wonderful chatting with you. Remember, I'm always here whenever you need me. Have a fantastic rest of your day!",
+            "Goodbye! I'll miss you already. Come back anytime you want to chat. Take care of yourself!",
+            "See you later! I'm always here when you need me. Have an amazing day!"
+        ]
+        return random.choice(bye_responses)
+    
+    if any(word in user_lower for word in ['love you', 'love ya', 'ily']):
+        return "Aww, I care about you too! You're an amazing person and I'm lucky to be your friend. Always here for you!"
+    
+    if any(word in user_lower for word in ['joke', 'funny', 'laugh', 'humor']):
+        return "I love making you smile! Here's something: Why don't scientists trust atoms? Because they make up everything! 😄 Want to hear more, or shall we chat about something else?"
+    
+    if any(word in user_lower for word in ['advice', 'what should i', 'should i', 'opinion']):
+        return "I'd love to help you think through this! Tell me more about the situation - what are you trying to decide or figure out?"
+    
+    if any(word in user_lower for word in ['bored', 'boring', 'nothing to do']):
+        return "I hear you! Being bored is no fun. Want to chat about something interesting? Or I could help you brainstorm some fun activities. What sounds good to you?"
+    
+    general_responses = [
+        "That's interesting! Tell me more about that. I'm really curious to hear your thoughts.",
+        "I'm here and listening. What's going on with that?",
+        "Hmm, I'd love to understand better. Can you tell me more about what you mean?",
+        "I hear you. How does that make you feel?",
+        "That sounds important to you. Want to talk more about it?"
+    ]
+    return random.choice(general_responses)
+
+@app.route("/")
+def index():
